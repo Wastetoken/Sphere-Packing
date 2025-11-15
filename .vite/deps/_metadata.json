@@ -1,0 +1,55 @@
+{
+  "hash": "3a93b7dc",
+  "configHash": "b9083193",
+  "lockfileHash": "6d87a993",
+  "browserHash": "0f208b94",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/.pnpm/react@19.1.1/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "b816f2e4",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../node_modules/.pnpm/react-dom@19.1.1_react@19.1.1/node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "b3c7d516",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/.pnpm/react@19.1.1/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "5c5a08a2",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../node_modules/.pnpm/react@19.1.1/node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "4184e0b2",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/.pnpm/react-dom@19.1.1_react@19.1.1/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "1f63e548",
+      "needsInterop": true
+    },
+    "three": {
+      "src": "../../node_modules/.pnpm/three@0.179.1/node_modules/three/build/three.module.js",
+      "file": "three.js",
+      "fileHash": "bdca6295",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-CBVJK7X2": {
+      "file": "chunk-CBVJK7X2.js"
+    },
+    "chunk-L2JFAXHR": {
+      "file": "chunk-L2JFAXHR.js"
+    },
+    "chunk-BUSYA2B4": {
+      "file": "chunk-BUSYA2B4.js"
+    }
+  }
+}

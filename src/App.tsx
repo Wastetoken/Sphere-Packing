@@ -370,10 +370,10 @@ export function SpherePackingHero({ className = "" }: SpherePackingHeroProps) {
       <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none" data-oid="gepmwsl">
         <div className="text-center text-white" data-oid="j0sf:w-">
           <h1 className="text-6xl md:text-8xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent" data-oid="a1ijnwx">
-            Sphere Packing
+            
           </h1>
           <p className="text-xl md:text-2xl text-gray-300 max-w-2xl mx-auto leading-relaxed" data-oid="49k6o_a">
-            Watch thousands of spheres find their perfect place through intelligent algorithms
+            
           </p>
         </div>
       </div>
